@@ -1,5 +1,3 @@
-# System Architecture
-
 TA Connect follows a client-server architecture.
 
 Frontend:
