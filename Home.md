@@ -12,5 +12,3 @@ This wiki contains documentation for:
 - [API Documentation](API-Documentation)
 - [Authentication Flow](Authentication-Flow)
 - [Development Setup](Development-Setup)
-- [Branching Strategy](Branching-Strategy)
-- [Deployment Guide](Deployment-Guide)
